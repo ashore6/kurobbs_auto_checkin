@@ -2,7 +2,7 @@ name: Monthly Kurobbs Goods Exchange
 run-name: Monthly Kurobbs Goods Exchange
 
 on:
-  workflow_dispatch:  //开启手动触发按钮
+  workflow_dispatch:
   schedule:
     # Start preflight at 11:55 Beijing time; the script waits until 12:00.
     - cron: '55 3 30 * *'
